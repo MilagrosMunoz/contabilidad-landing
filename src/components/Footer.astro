@@ -1,0 +1,79 @@
+---
+---
+<footer class="bg-stone-900 text-stone-400">
+
+  <!-- Footer principal -->
+  <div class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-4 gap-10">
+
+      <!-- Marca -->
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-4">
+          <span class="text-2xl">⚖</span>
+          <span class="text-xl font-bold font-serif text-white">Contaplus</span>
+        </div>
+        <p class="text-sm leading-relaxed max-w-xs mb-6">
+          Firma contable profesional con más de 15 años de experiencia. Tu tranquilidad financiera es nuestra misión.
+        </p>
+        <!-- Redes sociales -->
+        <div class="flex gap-3">
+          {["LinkedIn", "Facebook", "Instagram"].map(red => (
+            <a href="#" class="w-9 h-9 rounded-lg bg-stone-800 hover:bg-amber-700 flex items-center justify-center text-xs font-medium text-stone-300 hover:text-white transition-all">
+              {red[0]}
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <!-- Servicios -->
+      <div>
+        <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Servicios</h4>
+        <ul class="space-y-2.5 text-sm">
+          {[
+            "Contabilidad General",
+            "Declaraciones Tributarias",
+            "Asesoría Empresarial",
+            "Planilla y RRHH",
+            "Auditoría Interna",
+          ].map(s => (
+            <li>
+              <a href="#servicios" class="hover:text-amber-400 transition-colors">{s}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Contacto -->
+      <div>
+        <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contacto</h4>
+        <ul class="space-y-3 text-sm">
+          <li class="flex gap-2 items-start">
+            <span class="text-amber-500 mt-0.5">📍</span>
+            <span>Av. Javier Prado 1234,<br/>San Isidro, Lima</span>
+          </li>
+          <li class="flex gap-2 items-center">
+            <span class="text-amber-500">📞</span>
+            <span>+51 01 234 5678</span>
+          </li>
+          <li class="flex gap-2 items-center">
+            <span class="text-amber-500">✉️</span>
+            <span>contacto@contaplus.pe</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Barra inferior -->
+  <div class="border-t border-stone-800">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+      <span>© 2025 Contaplus. Todos los derechos reservados.</span>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-amber-400 transition-colors">Política de privacidad</a>
+        <a href="#" class="hover:text-amber-400 transition-colors">Términos de uso</a>
+      </div>
+    </div>
+  </div>
+
+</footer>

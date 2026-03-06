@@ -1,0 +1,72 @@
+---
+const servicios = [
+  {
+    icono: "📊",
+    titulo: "Contabilidad General",
+    desc: "Registro y control de todas las operaciones contables de tu empresa con reportes mensuales detallados.",
+    color: "from-amber-50 to-orange-50",
+    borde: "border-amber-200",
+  },
+  {
+    icono: "🧾",
+    titulo: "Declaraciones Tributarias",
+    desc: "Presentación oportuna de declaraciones ante la SUNAT. Evita multas y recargos con nuestro seguimiento proactivo.",
+    color: "from-stone-50 to-slate-50",
+    borde: "border-stone-200",
+  },
+  {
+    icono: "💼",
+    titulo: "Asesoría Empresarial",
+    desc: "Consultoría financiera estratégica para la toma de decisiones, análisis de rentabilidad y planificación fiscal.",
+    color: "from-amber-50 to-yellow-50",
+    borde: "border-amber-200",
+  },
+  {
+    icono: "👥",
+    titulo: "Planilla y RRHH",
+    desc: "Gestión completa de planillas, beneficios sociales, AFP, CTS y todos los aspectos laborales de tu equipo.",
+    color: "from-stone-50 to-zinc-50",
+    borde: "border-stone-200",
+  },
+  {
+    icono: "🏢",
+    titulo: "Constitución de Empresas",
+    desc: "Acompañamiento completo desde la creación de tu empresa: RUC, libros contables y registro en registros públicos.",
+    color: "from-orange-50 to-amber-50",
+    borde: "border-orange-200",
+  },
+  {
+    icono: "📁",
+    titulo: "Auditoría Interna",
+    desc: "Revisión independiente de tus estados financieros para garantizar integridad, confianza y control interno.",
+    color: "from-slate-50 to-stone-50",
+    borde: "border-slate-200",
+  },
+];
+---
+
+<section id="servicios" class="py-24 bg-stone-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Encabezado -->
+    <div class="text-center mb-16">
+      <span class="text-amber-700 text-sm font-medium tracking-widest uppercase">Lo que hacemos</span>
+      <h2 class="text-4xl font-bold font-serif text-stone-900 mt-2">Nuestros servicios</h2>
+      <p class="text-stone-500 mt-4 max-w-xl mx-auto">
+        Soluciones contables completas para que tú te enfoques en hacer crecer tu negocio.
+      </p>
+    </div>
+
+    <!-- Grid de servicios -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {servicios.map(s => (
+        <div class={`bg-gradient-to-br ${s.color} border ${s.borde} rounded-2xl p-6 hover:shadow-lg transition-all hover:-translate-y-1 cursor-default`}>
+          <div class="text-4xl mb-4">{s.icono}</div>
+          <h3 class="text-lg font-bold text-stone-800 mb-2">{s.titulo}</h3>
+          <p class="text-stone-500 text-sm leading-relaxed">{s.desc}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

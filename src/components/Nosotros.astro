@@ -1,0 +1,67 @@
+---
+---
+<section id="nosotros" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Encabezado -->
+    <div class="text-center mb-16">
+      <span class="text-amber-700 text-sm font-medium tracking-widest uppercase">Quiénes somos</span>
+      <h2 class="text-4xl font-bold font-serif text-stone-900 mt-2">Una firma con propósito</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- Imagen / ilustración -->
+      <div class="relative">
+        <div class="bg-gradient-to-br from-amber-50 to-stone-100 rounded-3xl p-10 text-center border border-amber-100">
+          <div class="text-8xl mb-4">⚖️</div>
+          <div class="grid grid-cols-2 gap-4 mt-6">
+            {[
+              { icon: "📊", text: "Análisis financiero" },
+              { icon: "🧾", text: "Declaraciones fiscales" },
+              { icon: "🏢", text: "Contabilidad empresarial" },
+              { icon: "📁", text: "Auditoría interna" },
+            ].map(item => (
+              <div class="bg-white rounded-xl p-3 shadow-sm border border-stone-100">
+                <div class="text-2xl mb-1">{item.icon}</div>
+                <div class="text-xs text-stone-600 font-medium">{item.text}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+        <!-- Decoración -->
+        <div class="absolute -top-4 -left-4 w-24 h-24 bg-amber-100 rounded-full -z-10"></div>
+        <div class="absolute -bottom-4 -right-4 w-16 h-16 bg-stone-200 rounded-full -z-10"></div>
+      </div>
+
+      <!-- Texto -->
+      <div>
+        <p class="text-stone-600 text-lg leading-relaxed mb-6">
+          Somos una firma contable fundada en 2009, dedicada a brindar soluciones financieras integrales para empresas y personas naturales en todo el país.
+        </p>
+        <p class="text-stone-600 leading-relaxed mb-8">
+          Nuestro equipo de contadores certificados trabaja con la más alta ética profesional, utilizando tecnología de punta para garantizar precisión, cumplimiento y tranquilidad a cada uno de nuestros clientes.
+        </p>
+
+        <!-- Valores -->
+        <div class="space-y-4">
+          {[
+            { titulo: "Transparencia total", desc: "Reportes claros y comunicación directa en cada proceso." },
+            { titulo: "Cumplimiento garantizado", desc: "Al día con la normativa fiscal vigente, sin sorpresas." },
+            { titulo: "Atención personalizada", desc: "Un contador dedicado para cada cliente." },
+          ].map(v => (
+            <div class="flex gap-4 items-start">
+              <div class="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                <div class="w-2 h-2 rounded-full bg-amber-600"></div>
+              </div>
+              <div>
+                <div class="font-semibold text-stone-800">{v.titulo}</div>
+                <div class="text-stone-500 text-sm">{v.desc}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
